@@ -4,8 +4,11 @@ A perception and control pipeline that lets a simulated mobile robot drive throu
 
 > **Note on the source code:** the code is not published here because of the course's academic integrity policy. This page describes the design, the results and what I learned.
 
-<!-- ADD HERE: demo video or GIF of the full run (robot driving, steering, stopping for the pedestrian) -->
-<!-- ![Demo](media/demo.gif) -->
+
+
+https://github.com/user-attachments/assets/aee9934e-45c6-4ac4-bfa2-34a71fd8a925
+
+
 
 ## What the system does
 
