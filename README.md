@@ -27,9 +27,6 @@ The system is made of three ROS 2 nodes that communicate through topics.
 
 Data flow: camera image → person detector → pedestrian boxes → controller → velocity command. In parallel: depth pointcloud → obstacle detector → 3D obstacle boxes → controller.
 
-<!-- ADD HERE: rqt_graph screenshot -->
-<!-- ![rqt graph](media/rqt_graph.png) -->
-
 ## How it works
 
 ### Person detection (`opencv_person_detector`)
@@ -39,8 +36,7 @@ Data flow: camera image → person detector → pedestrian boxes → controller 
 - A second output stream shows the image with red rectangles around detected people, for visual debugging in RViz.
 - The detector is configured once at start-up and reused for every frame, to avoid repeating expensive setup work.
 
-<!-- ADD HERE: RViz screenshot with the red detection box -->
-<!-- ![Person detection](media/person_detection.png) -->
+![Person detection in RViz](RSP_image.jpeg)
 
 ### Control (`control_barrel_world`)
 
